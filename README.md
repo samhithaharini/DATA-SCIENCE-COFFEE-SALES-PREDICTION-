@@ -20,7 +20,7 @@ The goal is to analyze historical sales data, identify key factors affecting sal
 - Pandas & NumPy (Data Processing)
 - Matplotlib & Seaborn (Visualization)
 - Scikit-learn (Machine Learning)
-- Jupyter Notebook / Streamlit (Optional)
+- Jupyter Notebook / Streamlit 
 
 ---
 
