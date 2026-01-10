@@ -46,5 +46,3 @@ The goal is to analyze historical sales data, identify key factors affecting sal
 The model successfully predicts coffee sales based on the given features and provides insights into how different factors influence sales trends.
 
 ---
-   ```bash
-   git clone <your-github-repo-link>
